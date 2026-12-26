@@ -1,482 +1,405 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Impresiones Seba | Tarifario, Impresión y Soporte en Chillán</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-  </head>
-  <body class="bg-slate-50 text-slate-800 font-sans">
-    <!-- Barra superior -->
-    <header
-      class="bg-white shadow-sm sticky top-0 z-10 border-b border-slate-100"
-    >
-      <div
-        class="max-w-5xl mx-auto px-4 py-4 flex flex-wrap justify-between items-center gap-3"
-      >
-        <div>
-          <h1 class="text-xl font-bold text-indigo-700 leading-tight">
-            Impresiones Seba
-          </h1>
-          <p class="text-xs text-slate-500">Chillán, Ñuble</p>
-        </div>
-        <div class="flex items-center gap-2">
-          <a
-            href="https://www.instagram.com/impresiones.seba/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="bg-pink-50 hover:bg-pink-100 text-pink-700 border border-pink-200 text-sm font-semibold px-3.5 py-2 rounded-lg transition"
-          >
-            Instagram
-          </a>
-          <button
-            type="button"
-            onclick="abrirCotizador()"
-            class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition"
-          >
-            Solicitar cotización
-          </button>
-        </div>
-      </div>
-    </header>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impresiones Seba | Tarifario, Impresión y Soporte en Chillán</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
 
-    <!-- Portada -->
-    <section class="max-w-5xl mx-auto px-4 py-12 text-center">
-      <span
-        class="inline-block bg-indigo-100 text-indigo-700 text-xs font-semibold px-3 py-1 rounded-full mb-4"
-      >
-        Atención directa · Chillán
-      </span>
-      <h2 class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-4">
-        Impresiones, Terminaciones y Soporte Técnico
-      </h2>
-      <p class="text-slate-600 max-w-2xl mx-auto mb-8">
-        Fotocopias, impresión fotográfica, anillados, plastificados, mantención
-        de impresoras y formateo de PC con precios claros.
-      </p>
-      <div class="flex flex-wrap justify-center gap-3">
-        <button
-          type="button"
-          onclick="abrirCotizador()"
-          class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-3 rounded-lg shadow transition"
-        >
-          Cotizar al instante
+  <!-- Barra superior -->
+  <header class="bg-white shadow-sm sticky top-0 z-10 border-b border-slate-100">
+    <div class="max-w-5xl mx-auto px-4 py-4 flex flex-wrap justify-between items-center gap-3">
+      <div>
+        <h1 class="text-xl font-bold text-indigo-700 leading-tight">Impresiones Seba</h1>
+        <p class="text-xs text-slate-500">Chillán, Ñuble</p>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="https://www.instagram.com/impresiones.seba/"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="bg-pink-50 hover:bg-pink-100 text-pink-700 border border-pink-200 text-sm font-semibold px-3.5 py-2 rounded-lg transition">
+          Instagram
+        </a>
+        <button type="button"
+                onclick="abrirCotizador()"
+                class="bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">
+          Solicitar cotización
         </button>
-        <a
-          href="#tarifario"
-          class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-lg shadow transition"
-        >
-          Ver Tarifario
-        </a>
-        <a
-          href="https://www.instagram.com/impresiones.seba/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 font-semibold px-6 py-3 rounded-lg transition"
-        >
-          @impresiones.seba
-        </a>
       </div>
-    </section>
+    </div>
+  </header>
 
-    <!-- Tarifario -->
-    <section id="tarifario" class="max-w-5xl mx-auto px-4 py-10 space-y-10">
-      <div>
-        <h3 class="text-xl font-bold text-slate-900 mb-4">
-          Copias e Impresiones
-        </h3>
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <div
-            class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start"
-          >
-            <div>
-              <h4 class="font-semibold text-slate-900">
-                Fotocopia Blanco y Negro
-              </h4>
-              <p class="text-xs text-slate-500 mt-1">
-                Copia rápida de documentos
-              </p>
-            </div>
-            <span class="font-bold text-indigo-700 whitespace-nowrap ml-3"
-              >$100</span
-            >
-          </div>
+  <!-- Portada -->
+  <section class="max-w-5xl mx-auto px-4 py-12 text-center">
+    <span class="inline-block bg-indigo-100 text-indigo-700 text-xs font-semibold px-3 py-1 rounded-full mb-4">
+      Atención directa · Chillán
+    </span>
+    <h2 class="text-3xl md:text-5xl font-extrabold text-slate-900 mb-4">
+      Impresiones, Terminaciones y Soporte Técnico
+    </h2>
+    <p class="text-slate-600 max-w-2xl mx-auto mb-8">
+      Fotocopias, impresión fotográfica, anillados, plastificados, mantención de impresoras y formateo de PC con precios claros.
+    </p>
+    <div class="flex flex-wrap justify-center gap-3">
+      <button type="button"
+              onclick="abrirCotizador()"
+              class="bg-emerald-600 hover:bg-emerald-700 text-white font-semibold px-6 py-3 rounded-lg shadow transition">
+        Cotizar al instante
+      </button>
+      <a href="#tarifario"
+         class="bg-indigo-600 hover:bg-indigo-700 text-white font-semibold px-6 py-3 rounded-lg shadow transition">
+        Ver Tarifario
+      </a>
+      <a href="https://www.instagram.com/impresiones.seba/"
+         target="_blank"
+         rel="noopener noreferrer"
+         class="bg-white hover:bg-slate-100 text-slate-800 border border-slate-300 font-semibold px-6 py-3 rounded-lg transition">
+        @impresiones.seba
+      </a>
+    </div>
+  </section>
 
-          <div
-            class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start"
-          >
-            <div>
-              <h4 class="font-semibold text-slate-900">Fotocopia Color</h4>
-              <p class="text-xs text-slate-500 mt-1">Copia a color nítida</p>
-            </div>
-            <span class="font-bold text-indigo-700 whitespace-nowrap ml-3"
-              >$200</span
-            >
-          </div>
-
-          <div
-            class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start"
-          >
-            <div>
-              <h4 class="font-semibold text-slate-900">
-                Impresión Blanco y Negro
-              </h4>
-              <p class="text-xs text-slate-500 mt-1">Desde archivo digital</p>
-            </div>
-            <span class="font-bold text-indigo-700 whitespace-nowrap ml-3"
-              >$200</span
-            >
-          </div>
-
-          <div
-            class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start"
-          >
-            <div>
-              <h4 class="font-semibold text-slate-900">Impresión Color</h4>
-              <p class="text-xs text-slate-500 mt-1">
-                Trabajos, guías y portadas
-              </p>
-            </div>
-            <span class="font-bold text-indigo-700 whitespace-nowrap ml-3"
-              >$300</span
-            >
-          </div>
-
-          <div
-            class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start"
-          >
-            <div>
-              <h4 class="font-semibold text-slate-900">
-                Impresión Papel Fotográfico
-              </h4>
-              <p class="text-xs text-slate-500 mt-1">
-                Alta calidad para fotos o láminas
-              </p>
-            </div>
-            <span class="font-bold text-indigo-700 whitespace-nowrap ml-3"
-              >$1.500</span
-            >
-          </div>
-        </div>
-      </div>
-
-      <div>
-        <h3 class="text-xl font-bold text-slate-900 mb-4">Terminaciones</h3>
-        <div class="grid gap-4 sm:grid-cols-2">
-          <div
-            class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start"
-          >
-            <div>
-              <h4 class="font-semibold text-slate-900">Plastificados</h4>
-              <p class="text-xs text-slate-500 mt-1">Protección según tamaño</p>
-            </div>
-            <span class="font-bold text-indigo-700 whitespace-nowrap ml-3"
-              >Desde $800</span
-            >
-          </div>
-
-          <div
-            class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start"
-          >
-            <div>
-              <h4 class="font-semibold text-slate-900">Anillados</h4>
-              <p class="text-xs text-slate-500 mt-1">
-                Según cantidad de hojas y tapas
-              </p>
-            </div>
-            <span class="font-bold text-indigo-700 whitespace-nowrap ml-3"
-              >Desde $2.000</span
-            >
-          </div>
-        </div>
-      </div>
-
-      <div>
-        <h3 class="text-xl font-bold text-slate-900 mb-4">
-          Soporte Técnico y Dominios
-        </h3>
-        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <div
-            class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start"
-          >
-            <div>
-              <h4 class="font-semibold text-slate-900">
-                Mantención a Impresora
-              </h4>
-              <p class="text-xs text-slate-500 mt-1">
-                Revisión y cuidado del equipo
-              </p>
-            </div>
-            <span class="font-bold text-indigo-700 whitespace-nowrap ml-3"
-              >$5.000</span
-            >
-          </div>
-
-          <div
-            class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start"
-          >
-            <div>
-              <h4 class="font-semibold text-slate-900">
-                Formateo de Computadores
-              </h4>
-              <p class="text-xs text-slate-500 mt-1">
-                Limpieza y reinstalación de sistema
-              </p>
-            </div>
-            <span class="font-bold text-indigo-700 whitespace-nowrap ml-3"
-              >$15.000</span
-            >
-          </div>
-
-          <div
-            class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start"
-          >
-            <div>
-              <h4 class="font-semibold text-slate-900">Dominio Vigente</h4>
-              <p class="text-xs text-slate-500 mt-1">
-                Gestión / consulta de dominio
-              </p>
-            </div>
-            <span class="font-bold text-indigo-700 whitespace-nowrap ml-3"
-              >$1.500</span
-            >
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Modal de cotización -->
-    <div
-      id="modalCotizador"
-      class="fixed inset-0 bg-slate-900/50 hidden items-center justify-center p-4 z-50"
-    >
-      <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl space-y-4">
-        <div class="flex justify-between items-center">
-          <h3 class="text-lg font-bold text-slate-900">Cotizar por WhatsApp</h3>
-          <button
-            type="button"
-            onclick="cerrarCotizador()"
-            class="text-slate-400 hover:text-slate-700 text-xl leading-none"
-          >
-            &times;
-          </button>
-        </div>
-
-        <form id="formCotizador" class="space-y-3 text-sm">
+  <!-- Tarifario -->
+  <section id="tarifario" class="max-w-5xl mx-auto px-4 py-10 space-y-10">
+    <div>
+      <h3 class="text-xl font-bold text-slate-900 mb-4">Copias e Impresiones</h3>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start">
           <div>
-            <label class="block font-medium text-slate-700 mb-1"
-              >Servicio</label
-            >
-            <select
-              id="servicioSelect"
-              onchange="actualizarEstimacion()"
-              class="w-full border border-slate-300 rounded-lg px-3 py-2"
-            >
-              <option value="Fotocopia Blanco y Negro|100|false">
-                Fotocopia B/N ($100)
-              </option>
-              <option value="Fotocopia Color|200|false">
-                Fotocopia Color ($200)
-              </option>
-              <option value="Impresión Blanco y Negro|200|false">
-                Impresión B/N ($200)
-              </option>
-              <option value="Impresión Color|300|false">
-                Impresión Color ($300)
-              </option>
-              <option value="Impresión Papel Fotográfico|1500|false">
-                Papel Fotográfico ($1.500)
-              </option>
-              <option value="Plastificados|800|true">
-                Plastificados (desde $800)
-              </option>
-              <option value="Anillados|2000|true">
-                Anillados (desde $2.000)
-              </option>
-              <option value="Mantención a Impresora|5000|false">
-                Mantención Impresora ($5.000)
-              </option>
-              <option value="Formateo de Computadores|15000|false">
-                Formateo PC ($15.000)
-              </option>
-              <option value="Dominio Vigente|1500|false">
-                Dominio Vigente ($1.500)
-              </option>
-            </select>
+            <h4 class="font-semibold text-slate-900">Fotocopia Blanco y Negro</h4>
+            <p class="text-xs text-slate-500 mt-1">Copia rápida de documentos</p>
           </div>
+          <span class="font-bold text-indigo-700 whitespace-nowrap ml-3">$100</span>
+        </div>
 
-          <div class="grid grid-cols-2 gap-3">
-            <div>
-              <label class="block font-medium text-slate-700 mb-1"
-                >Cantidad</label
-              >
-              <input
-                id="cantidadInput"
-                type="number"
-                min="1"
-                value="1"
-                oninput="actualizarEstimacion()"
-                class="w-full border border-slate-300 rounded-lg px-3 py-2"
-              />
-            </div>
-            <div>
-              <label class="block font-medium text-slate-700 mb-1"
-                >Tu nombre</label
-              >
-              <input
-                id="nombreInput"
-                type="text"
-                placeholder="Opcional"
-                class="w-full border border-slate-300 rounded-lg px-3 py-2"
-              />
-            </div>
-          </div>
-
+        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start">
           <div>
-            <label class="block font-medium text-slate-700 mb-1"
-              >Detalles (tamaño, hojas, etc.)</label
-            >
-            <textarea
-              id="detalleInput"
-              rows="2"
-              placeholder="Ej: oficio, tapa transparente..."
-              class="w-full border border-slate-300 rounded-lg px-3 py-2"
-            ></textarea>
+            <h4 class="font-semibold text-slate-900">Fotocopia Color</h4>
+            <p class="text-xs text-slate-500 mt-1">Copia a color nítida</p>
           </div>
+          <span class="font-bold text-indigo-700 whitespace-nowrap ml-3">$200</span>
+        </div>
 
-          <div
-            class="bg-slate-50 border border-slate-200 rounded-lg p-3 flex justify-between items-center"
-          >
-            <span class="text-slate-600">Estimación inicial:</span>
-            <span id="totalEstimado" class="font-bold text-indigo-700"
-              >$100</span
-            >
+        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start">
+          <div>
+            <h4 class="font-semibold text-slate-900">Impresión Blanco y Negro</h4>
+            <p class="text-xs text-slate-500 mt-1">Desde archivo digital</p>
           </div>
+          <span class="font-bold text-indigo-700 whitespace-nowrap ml-3">$200</span>
+        </div>
 
-          <button
-            type="submit"
-            class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 rounded-lg transition"
-          >
-            Enviar cotización a WhatsApp
-          </button>
-        </form>
+        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start">
+          <div>
+            <h4 class="font-semibold text-slate-900">Impresión Color</h4>
+            <p class="text-xs text-slate-500 mt-1">Trabajos, guías y portadas</p>
+          </div>
+          <span class="font-bold text-indigo-700 whitespace-nowrap ml-3">$300</span>
+        </div>
+
+        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start">
+          <div>
+            <h4 class="font-semibold text-slate-900">Impresión Papel Fotográfico</h4>
+            <p class="text-xs text-slate-500 mt-1">Alta calidad para fotos o láminas</p>
+          </div>
+          <span class="font-bold text-indigo-700 whitespace-nowrap ml-3">$1.500</span>
+        </div>
       </div>
     </div>
 
-    <!-- Contacto y retiro -->
-    <section class="bg-white border-t border-slate-200 mt-8">
-      <div class="max-w-5xl mx-auto px-4 py-12 grid gap-8 md:grid-cols-2">
-        <div>
-          <h3 class="text-xl font-bold mb-3">¿Cómo pedir?</h3>
-          <ol class="list-decimal list-inside text-slate-600 space-y-2 text-sm">
-            <li>Completa el cotizador o escríbenos por WhatsApp.</li>
-            <li>Envía tu archivo o coordina la entrega del equipo.</li>
-            <li>Retiras en Avenida Los Alerces 1046 Chillán y pagas al recibir.</li>
-          </ol>
+    <div>
+      <h3 class="text-xl font-bold text-slate-900 mb-4">Terminaciones</h3>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start">
+          <div>
+            <h4 class="font-semibold text-slate-900">Plastificados</h4>
+            <p class="text-xs text-slate-500 mt-1">Protección según tamaño</p>
+          </div>
+          <span class="font-bold text-indigo-700 whitespace-nowrap ml-3">Desde $800</span>
         </div>
-        <div
-          class="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-2"
-        >
-          <h3 class="text-xl font-bold mb-1">Contacto y Retiro</h3>
-          <p class="text-sm text-slate-600">
-            <strong>Ciudad:</strong> Chillán, Chile
-          </p>
-          <p class="text-sm text-slate-600">
-            <strong>Instagram:</strong>
-            <a
-              href="https://www.instagram.com/impresiones.seba/"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="text-indigo-700 underline"
-              >@impresiones.seba</a
-            >
-          </p>
-          <p class="text-sm text-slate-600">
-            <strong>Pagos:</strong> Efectivo, transferencia y tarjetas
-          </p>
-          <button
-            type="button"
-            onclick="abrirCotizador()"
-            class="mt-3 inline-block w-full text-center bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 rounded-lg transition"
-          >
-            Solicitar cotización ahora
-          </button>
+
+        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start">
+          <div>
+            <h4 class="font-semibold text-slate-900">Anillados</h4>
+            <p class="text-xs text-slate-500 mt-1">Según cantidad de hojas y tapas</p>
+          </div>
+          <span class="font-bold text-indigo-700 whitespace-nowrap ml-3">Desde $2.000</span>
         </div>
       </div>
-    </section>
+    </div>
 
-    <footer class="text-center text-xs text-slate-400 py-6 space-y-1">
-      <p>© 2026 Impresiones Seba — Chillán, Chile</p>
-      <p>
-        <a
-          href="https://www.instagram.com/impresiones.seba/"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="hover:text-slate-600"
-          >Instagram: @impresiones.seba</a
-        >
-      </p>
-    </footer>
+    <div>
+      <h3 class="text-xl font-bold text-slate-900 mb-4">Soporte Técnico y Dominios</h3>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start">
+          <div>
+            <h4 class="font-semibold text-slate-900">Mantención a Impresora</h4>
+            <p class="text-xs text-slate-500 mt-1">Revisión y cuidado del equipo</p>
+          </div>
+          <span class="font-bold text-indigo-700 whitespace-nowrap ml-3">$5.000</span>
+        </div>
 
-    <script>
-      const WHATSAPP_NUMBER = "56971594782"; // Reemplaza con tu número real
+        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start">
+          <div>
+            <h4 class="font-semibold text-slate-900">Formateo de Computadores</h4>
+            <p class="text-xs text-slate-500 mt-1">Limpieza y reinstalación de sistema</p>
+          </div>
+          <span class="font-bold text-indigo-700 whitespace-nowrap ml-3">$15.000</span>
+        </div>
 
-      function abrirCotizador() {
-        const modal = document.getElementById("modalCotizador");
-        modal.classList.remove("hidden");
-        modal.classList.add("flex");
-        actualizarEstimacion();
+        <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm flex justify-between items-start">
+          <div>
+            <h4 class="font-semibold text-slate-900">Dominio Vigente</h4>
+            <p class="text-xs text-slate-500 mt-1">Gestión / consulta de dominio</p>
+          </div>
+          <span class="font-bold text-indigo-700 whitespace-nowrap ml-3">$1.500</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal de cotización -->
+  <div id="modalCotizador" class="fixed inset-0 bg-slate-900/50 hidden items-center justify-center p-4 z-50 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-xl space-y-4 my-8">
+      <div class="flex justify-between items-center">
+        <h3 class="text-lg font-bold text-slate-900">Cotizar y enviar pedido</h3>
+        <button type="button" onclick="cerrarCotizador()" class="text-slate-400 hover:text-slate-700 text-xl leading-none">&times;</button>
+      </div>
+
+      <form id="formCotizador" class="space-y-3 text-sm">
+        <div>
+          <label class="block font-medium text-slate-700 mb-1">Servicio</label>
+          <select id="servicioSelect" onchange="actualizarEstimacion()" class="w-full border border-slate-300 rounded-lg px-3 py-2">
+            <option value="Fotocopia Blanco y Negro|100|false">Fotocopia B/N ($100)</option>
+            <option value="Fotocopia Color|200|false">Fotocopia Color ($200)</option>
+            <option value="Impresión Blanco y Negro|200|false">Impresión B/N ($200)</option>
+            <option value="Impresión Color|300|false">Impresión Color ($300)</option>
+            <option value="Impresión Papel Fotográfico|1500|false">Papel Fotográfico ($1.500)</option>
+            <option value="Plastificados|800|true">Plastificados (desde $800)</option>
+            <option value="Anillados|2000|true">Anillados (desde $2.000)</option>
+            <option value="Mantención a Impresora|5000|false">Mantención Impresora ($5.000)</option>
+            <option value="Formateo de Computadores|15000|false">Formateo PC ($15.000)</option>
+            <option value="Dominio Vigente|1500|false">Dominio Vigente ($1.500)</option>
+          </select>
+        </div>
+
+        <div class="grid grid-cols-2 gap-3">
+          <div>
+            <label class="block font-medium text-slate-700 mb-1">Cantidad</label>
+            <input id="cantidadInput" type="number" min="1" value="1" oninput="actualizarEstimacion()" class="w-full border border-slate-300 rounded-lg px-3 py-2" />
+          </div>
+          <div>
+            <label class="block font-medium text-slate-700 mb-1">Tu nombre</label>
+            <input id="nombreInput" type="text" placeholder="Opcional" class="w-full border border-slate-300 rounded-lg px-3 py-2" />
+          </div>
+        </div>
+
+        <!-- Archivo a imprimir -->
+        <div>
+          <label class="block font-medium text-slate-700 mb-1">Archivo a imprimir (DOCX, PNG o PDF)</label>
+          <input id="archivoInput"
+                 type="file"
+                 accept=".docx,.png,.pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,image/png,application/pdf"
+                 onchange="validarArchivo()"
+                 class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:font-semibold file:bg-indigo-50 file:text-indigo-700 hover:file:bg-indigo-100 border border-slate-300 rounded-lg p-1.5" />
+          <p id="archivoEstado" class="text-xs text-slate-500 mt-1">Máximo 15 MB. Recuerda adjuntarlo en el chat de WhatsApp al abrir.</p>
+        </div>
+
+        <!-- Medio de pago -->
+        <div>
+          <span class="block font-medium text-slate-700 mb-1">Medio de pago</span>
+          <div class="grid grid-cols-2 gap-2">
+            <label class="flex items-center gap-2 border border-slate-300 rounded-lg px-3 py-2 cursor-pointer">
+              <input type="radio" name="medioPago" value="Efectivo" checked class="accent-emerald-600" />
+              <span>Efectivo</span>
+            </label>
+            <label class="flex items-center gap-2 border border-slate-300 rounded-lg px-3 py-2 cursor-pointer">
+              <input type="radio" name="medioPago" value="Tarjeta" class="accent-emerald-600" />
+              <span>Tarjeta</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Documento tributario -->
+        <div>
+          <span class="block font-medium text-slate-700 mb-1">Documento tributario</span>
+          <div class="grid grid-cols-2 gap-2">
+            <label class="flex items-center gap-2 border border-slate-300 rounded-lg px-3 py-2 cursor-pointer">
+              <input type="radio" name="documentoTributario" value="Boleta" checked onchange="toggleFactura()" class="accent-indigo-600" />
+              <span>Boleta</span>
+            </label>
+            <label class="flex items-center gap-2 border border-slate-300 rounded-lg px-3 py-2 cursor-pointer">
+              <input type="radio" name="documentoTributario" value="Factura" onchange="toggleFactura()" class="accent-indigo-600" />
+              <span>Factura</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Campos solo si es Factura -->
+        <div id="camposFactura" class="hidden bg-slate-50 border border-slate-200 rounded-xl p-3 space-y-2">
+          <p class="text-xs font-semibold text-slate-700">Datos para Factura</p>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <input id="rutFactura" type="text" placeholder="RUT empresa (ej: 76.123.456-7)" class="w-full border border-slate-300 rounded-lg px-3 py-1.5 bg-white" />
+            <input id="giroFactura" type="text" placeholder="Giro comercial" class="w-full border border-slate-300 rounded-lg px-3 py-1.5 bg-white" />
+          </div>
+          <input id="razonSocialFactura" type="text" placeholder="Razón social" class="w-full border border-slate-300 rounded-lg px-3 py-1.5 bg-white" />
+        </div>
+
+        <div>
+          <label class="block font-medium text-slate-700 mb-1">Detalles (tamaño, hojas, etc.)</label>
+          <textarea id="detalleInput" rows="2" placeholder="Ej: oficio, tapa transparente..." class="w-full border border-slate-300 rounded-lg px-3 py-2"></textarea>
+        </div>
+
+        <div class="bg-slate-50 border border-slate-200 rounded-lg p-3 flex justify-between items-center">
+          <span class="text-slate-600">Estimación inicial:</span>
+          <span id="totalEstimado" class="font-bold text-indigo-700">$100</span>
+        </div>
+
+        <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 rounded-lg transition">
+          Enviar cotización a WhatsApp
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Contacto y retiro -->
+  <section class="bg-white border-t border-slate-200 mt-8">
+    <div class="max-w-5xl mx-auto px-4 py-12 grid gap-8 md:grid-cols-2">
+      <div>
+        <h3 class="text-xl font-bold mb-3">¿Cómo pedir?</h3>
+        <ol class="list-decimal list-inside text-slate-600 space-y-2 text-sm">
+          <li>Completa el cotizador, sube tu DOCX/PNG/PDF y elige pago y documento.</li>
+          <li>Se abrirá WhatsApp con el resumen listo; adjunta el archivo si no usas enlace.</li>
+          <li>Retiras en Chillán y pagas en efectivo o tarjeta.</li>
+        </ol>
+      </div>
+      <div class="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-2">
+        <h3 class="text-xl font-bold mb-1">Contacto y Retiro</h3>
+        <p class="text-sm text-slate-600"><strong>Ciudad:</strong> Chillán, Chile</p>
+        <p class="text-sm text-slate-600"><strong>Instagram:</strong> <a href="https://www.instagram.com/impresiones.seba/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline">@impresiones.seba</a></p>
+        <p class="text-sm text-slate-600"><strong>Pagos:</strong> Efectivo y tarjeta · Boleta o factura</p>
+        <button type="button"
+                onclick="abrirCotizador()"
+                class="mt-3 inline-block w-full text-center bg-emerald-600 hover:bg-emerald-700 text-white font-semibold py-2.5 rounded-lg transition">
+          Solicitar cotización ahora
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="text-center text-xs text-slate-400 py-6 space-y-1">
+    <p>© 2026 Impresiones Seba — Chillán, Chile</p>
+    <p><a href="https://www.instagram.com/impresiones.seba/" target="_blank" rel="noopener noreferrer" class="hover:text-slate-600">Instagram: @impresiones.seba</a></p>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "569XXXXXXXX"; // Reemplaza con tu número real
+    const MAX_BYTES = 15 * 1024 * 1024;
+    const EXT_PERMITIDAS = [".docx", ".png", ".pdf"];
+
+    function abrirCotizador() {
+      const modal = document.getElementById("modalCotizador");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      actualizarEstimacion();
+      toggleFactura();
+    }
+
+    function cerrarCotizador() {
+      const modal = document.getElementById("modalCotizador");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function toggleFactura() {
+      const doc = document.querySelector('input[name="documentoTributario"]:checked')?.value;
+      const box = document.getElementById("camposFactura");
+      box.classList.toggle("hidden", doc !== "Factura");
+    }
+
+    function validarArchivo() {
+      const input = document.getElementById("archivoInput");
+      const estado = document.getElementById("archivoEstado");
+      const file = input.files?.[0];
+      if (!file) {
+        estado.className = "text-xs text-slate-500 mt-1";
+        estado.textContent = "Máximo 15 MB. Recuerda adjuntarlo en el chat de WhatsApp al abrir.";
+        return null;
       }
 
-      function cerrarCotizador() {
-        const modal = document.getElementById("modalCotizador");
-        modal.classList.add("hidden");
-        modal.classList.remove("flex");
+      const lower = file.name.toLowerCase();
+      const extOk = EXT_PERMITIDAS.some((ext) => lower.endsWith(ext));
+      if (!extOk) {
+        input.value = "";
+        estado.className = "text-xs text-rose-600 mt-1";
+        estado.textContent = "Formato no permitido. Solo se aceptan archivos .docx, .png o .pdf.";
+        return null;
       }
 
-      function actualizarEstimacion() {
-        const [nombre, precioStr, esDesdeStr] = document
-          .getElementById("servicioSelect")
-          .value.split("|");
-        const cantidad = Math.max(
-          1,
-          parseInt(document.getElementById("cantidadInput").value || "1", 10),
-        );
-        const total = Number(precioStr) * cantidad;
-        const prefijo = esDesdeStr === "true" ? "Desde " : "";
-        document.getElementById("totalEstimado").textContent =
-          `${prefijo}$${total.toLocaleString("es-CL")}`;
+      if (file.size > MAX_BYTES) {
+        input.value = "";
+        estado.className = "text-xs text-rose-600 mt-1";
+        estado.textContent = "El archivo supera los 15 MB.";
+        return null;
       }
 
-      document
-        .getElementById("formCotizador")
-        .addEventListener("submit", function (e) {
-          e.preventDefault();
-          const [servicio, precioStr, esDesdeStr] = document
-            .getElementById("servicioSelect")
-            .value.split("|");
-          const cantidad = Math.max(
-            1,
-            parseInt(document.getElementById("cantidadInput").value || "1", 10),
-          );
-          const nombre = document.getElementById("nombreInput").value.trim();
-          const detalle = document.getElementById("detalleInput").value.trim();
-          const total = Number(precioStr) * cantidad;
-          const prefijo = esDesdeStr === "true" ? "desde " : "";
+      const mb = (file.size / (1024 * 1024)).toFixed(2);
+      estado.className = "text-xs text-emerald-700 mt-1";
+      estado.textContent = `Archivo listo: ${file.name} (${mb} MB)`;
+      return file;
+    }
 
-          const lineas = [
-            "Hola Seba, quiero cotizar:",
-            `• Servicio: ${servicio}`,
-            `• Cantidad: ${cantidad}`,
-            `• Estimado: ${prefijo}$${total.toLocaleString("es-CL")}`,
-            nombre ? `• Nombre: ${nombre}` : null,
-            detalle ? `• Detalles: ${detalle}` : null,
-            "• Instagram de referencia: https://www.instagram.com/impresiones.seba/",
-          ].filter(Boolean);
+    function actualizarEstimacion() {
+      const [nombre, precioStr, esDesdeStr] = document.getElementById("servicioSelect").value.split("|");
+      const cantidad = Math.max(1, parseInt(document.getElementById("cantidadInput").value || "1", 10));
+      const total = Number(precioStr) * cantidad;
+      const prefijo = esDesdeStr === "true" ? "Desde " : "";
+      document.getElementById("totalEstimado").textContent =
+        `${prefijo}$${total.toLocaleString("es-CL")}`;
+    }
 
-          const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lineas.join("\n"))}`;
-          window.open(url, "_blank", "noopener,noreferrer");
-        });
-    </script>
-  </body>
+    document.getElementById("formCotizador").addEventListener("submit", function (e) {
+      e.preventDefault();
+      const [servicio, precioStr, esDesdeStr] = document.getElementById("servicioSelect").value.split("|");
+      const cantidad = Math.max(1, parseInt(document.getElementById("cantidadInput").value || "1", 10));
+      const nombre = document.getElementById("nombreInput").value.trim();
+      const detalle = document.getElementById("detalleInput").value.trim();
+      const medioPago = document.querySelector('input[name="medioPago"]:checked')?.value || "Efectivo";
+      const docTrib = document.querySelector('input[name="documentoTributario"]:checked')?.value || "Boleta";
+      const file = validarArchivo();
+
+      const rut = document.getElementById("rutFactura").value.trim();
+      const razon = document.getElementById("razonSocialFactura").value.trim();
+      const giro = document.getElementById("giroFactura").value.trim();
+
+      if (docTrib === "Factura" && (!rut || !razon)) {
+        alert("Para factura, completa al menos el RUT y la razón social.");
+        return;
+      }
+
+      const total = Number(precioStr) * cantidad;
+      const prefijo = esDesdeStr === "true" ? "desde " : "";
+
+      const lineas = [
+        "Hola Seba, quiero cotizar:",
+        `• Servicio: ${servicio}`,
+        `• Cantidad: ${cantidad}`,
+        `• Estimado: ${prefijo}$${total.toLocaleString("es-CL")}`,
+        `• Pago: ${medioPago}`,
+        `• Documento: ${docTrib}`,
+        docTrib === "Factura" ? `• RUT Factura: ${rut}` : null,
+        docTrib === "Factura" ? `• Razón social: ${razon}` : null,
+        docTrib === "Factura" && giro ? `• Giro: ${giro}` : null,
+        file ? `• Archivo a adjuntar: ${file.name}` : "• Archivo: sin archivo adjunto",
+        nombre ? `• Nombre: ${nombre}` : null,
+        detalle ? `• Detalles: ${detalle}` : null,
+        "• Instagram: https://www.instagram.com/impresiones.seba/"
+      ].filter(Boolean);
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lineas.join("\n"))}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    });
+  </script>
+</body>
 </html>
