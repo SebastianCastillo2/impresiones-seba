@@ -161,10 +161,10 @@
 
   <!-- Modal de cotización -->
   <div id="modalCotizador" class="fixed inset-0 bg-slate-900/50 hidden items-center justify-center p-4 z-50 overflow-y-auto">
-    <div class="bg-white rounded-2xl max-w-lg w-full p-6 shadow-xl space-y-4 my-8">
-      <div class="flex justify-between items-center">
+    <div class="bg-white rounded-2xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 shadow-xl space-y-4 my-4">
+      <div class="flex justify-between items-center sticky top-0 bg-white pb-2 border-b border-slate-100">
         <h3 class="text-lg font-bold text-slate-900">Cotizar y enviar pedido</h3>
-        <button type="button" onclick="cerrarCotizador()" class="text-slate-400 hover:text-slate-700 text-xl leading-none">&times;</button>
+        <button type="button" onclick="cerrarCotizador()" class="text-slate-400 hover:text-slate-700 text-2xl leading-none">&times;</button>
       </div>
 
       <form id="formCotizador" class="space-y-3 text-sm">
@@ -196,14 +196,18 @@
         </div>
 
         <!-- Archivo a imprimir -->
-        <div>
-          <label class="block font-medium text-slate-700 mb-1">Archivo a imprimir (DOCX, PNG o PDF)</label>
+        <div class="bg-indigo-50/60 border border-indigo-200 rounded-xl p-3">
+          <label for="archivoInput" class="block font-semibold text-indigo-950 mb-1">
+            Subir archivo a imprimir (DOCX, PNG o PDF)
+          </label>
           <input id="archivoInput"
                  type="file"
                  accept=".docx,.png,.pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document,image/png,application/pdf"
                  onchange="validarArchivo()"
-                 class="block w-full text-xs text-slate-600 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:font-semibold file:bg-indigo-50 file:text-indigo-700 hover:file:bg-indigo-100 border border-slate-300 rounded-lg p-1.5" />
-          <p id="archivoEstado" class="text-xs text-slate-500 mt-1">Máximo 15 MB. Recuerda adjuntarlo en el chat de WhatsApp al abrir.</p>
+                 class="block w-full text-xs text-slate-700 file:mr-3 file:py-2 file:px-3 file:rounded-lg file:border-0 file:font-semibold file:bg-indigo-600 file:text-white hover:file:bg-indigo-700 bg-white border border-slate-300 rounded-lg p-1.5" />
+          <p id="archivoEstado" class="text-xs text-slate-600 mt-1.5">
+            Máximo 15 MB. Se indicará el archivo en el mensaje; adjúntalo en WhatsApp al abrir.
+          </p>
         </div>
 
         <!-- Medio de pago -->
@@ -277,6 +281,7 @@
       <div class="bg-slate-50 p-6 rounded-xl border border-slate-200 space-y-2">
         <h3 class="text-xl font-bold mb-1">Contacto y Retiro</h3>
         <p class="text-sm text-slate-600"><strong>Ciudad:</strong> Chillán, Chile</p>
+        <p class="text-sm text-slate-600"><strong>WhatsApp:</strong> +56 9 7159 4782</p>
         <p class="text-sm text-slate-600"><strong>Instagram:</strong> <a href="https://www.instagram.com/impresiones.seba/" target="_blank" rel="noopener noreferrer" class="text-indigo-700 underline">@impresiones.seba</a></p>
         <p class="text-sm text-slate-600"><strong>Pagos:</strong> Efectivo y tarjeta · Boleta o factura</p>
         <button type="button"
@@ -294,7 +299,7 @@
   </footer>
 
   <script>
-    const WHATSAPP_NUMBER = "56971594782"; // Reemplaza con tu número real
+    const WHATSAPP_NUMBER = "56971594782";
     const MAX_BYTES = 15 * 1024 * 1024;
     const EXT_PERMITIDAS = [".docx", ".png", ".pdf"];
 
@@ -323,8 +328,8 @@
       const estado = document.getElementById("archivoEstado");
       const file = input.files?.[0];
       if (!file) {
-        estado.className = "text-xs text-slate-500 mt-1";
-        estado.textContent = "Máximo 15 MB. Recuerda adjuntarlo en el chat de WhatsApp al abrir.";
+        estado.className = "text-xs text-slate-600 mt-1.5";
+        estado.textContent = "Máximo 15 MB. Se indicará el archivo en el mensaje; adjúntalo en WhatsApp al abrir.";
         return null;
       }
 
@@ -332,20 +337,20 @@
       const extOk = EXT_PERMITIDAS.some((ext) => lower.endsWith(ext));
       if (!extOk) {
         input.value = "";
-        estado.className = "text-xs text-rose-600 mt-1";
+        estado.className = "text-xs text-rose-600 mt-1.5";
         estado.textContent = "Formato no permitido. Solo se aceptan archivos .docx, .png o .pdf.";
         return null;
       }
 
       if (file.size > MAX_BYTES) {
         input.value = "";
-        estado.className = "text-xs text-rose-600 mt-1";
+        estado.className = "text-xs text-rose-600 mt-1.5";
         estado.textContent = "El archivo supera los 15 MB.";
         return null;
       }
 
       const mb = (file.size / (1024 * 1024)).toFixed(2);
-      estado.className = "text-xs text-emerald-700 mt-1";
+      estado.className = "text-xs text-emerald-700 mt-1.5";
       estado.textContent = `Archivo listo: ${file.name} (${mb} MB)`;
       return file;
     }
